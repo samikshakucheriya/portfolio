@@ -281,7 +281,7 @@ window.PORTFOLIO_DATA = {
       myContribution:
         "Design direction, personal copy, visual layout customization, portrait integration, and data configuration.",
       githubUrl: "https://github.com/samikshakucheriya/portfolio",
-      docsUrl: "",
+      docsUrl: "https://portfolio-samiksha2978.vercel.app/",
     },
   ],
 
