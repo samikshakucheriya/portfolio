@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samiksha Kucheriya | AI, Ideas &amp; Everything I'm Building</title>
+  <meta
+    name="description"
+    content="Explore Samiksha Kucheriya's journey as a first-year B.Tech CS AI/ML student, learning Python, exploring artificial intelligence, and discovering the world of startups and technology."
+  />
+  <meta name="author" content="Samiksha Kucheriya" />
+  <meta name="theme-color" content="#080808" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Samiksha Kucheriya | AI, Ideas &amp; Everything I'm Building" />
+  <meta
+    property="og:description"
+    content="Explore Samiksha Kucheriya's journey as a first-year B.Tech CS AI/ML student, learning Python, exploring artificial intelligence, and discovering the world of startups and technology."
+  />
+
+  <!-- Custom SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23080808'/%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23FF987B'/%3E%3Cstop offset='55%25' stop-color='%23FF4B1F'/%3E%3Cstop offset='100%25' stop-color='%238F0909'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M32 12L48 28L32 44L16 28Z' fill='url(%23g)'/%3E%3Cpath d='M22 44H42L32 54Z' fill='%23F5F2EE' opacity='0.9'/%3E%3C/svg%3E"
+  />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Subtle Desktop Glowing Cursor Aura -->
+  <div class="cursor-aura" id="cursor-aura" aria-hidden="true"></div>
+
+  <!-- Global Film Grain & Noise Overlay -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Minimal Floating Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="floating-nav" aria-label="Primary Navigation">
+      <a href="#home" class="nav-brand" aria-label="Samiksha Kucheriya Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L20 9.5L12 17L4 9.5L12 2Z" fill="currentColor" />
+            <path d="M6.5 16.5H17.5L12 22L6.5 16.5Z" fill="#FF4B1F" />
+          </svg>
+        </span>
+        <span class="brand-text">SK<span class="brand-dot">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#contributions" class="nav-link" data-section="contributions">Contributions</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#journey" class="nav-link" data-section="journey">Journey</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="nav-cta">
+          <span>Let's Talk</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link" data-section="home"><span>01</span> Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-section="about"><span>02</span> About</a></li>
+        <li><a href="#skills" class="mobile-nav-link" data-section="skills"><span>03</span> Skills</a></li>
+        <li><a href="#contributions" class="mobile-nav-link" data-section="contributions"><span>04</span> Contributions</a></li>
+        <li><a href="#projects" class="mobile-nav-link" data-section="projects"><span>05</span> Projects</a></li>
+        <li><a href="#journey" class="mobile-nav-link" data-section="journey"><span>06</span> Journey</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-section="contact"><span>07</span> Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         1. HERO SECTION
+    ====================================================================== -->
+    <section id="home" class="hero-section">
+      <!-- Atmospheric Blurred Red/Orange Backdrop & Abstract Silhouette -->
+      <div class="hero-atmosphere" aria-hidden="true">
+        <div class="orb orb-primary"></div>
+        <div class="orb orb-crimson"></div>
+        <div class="orb orb-coral"></div>
+        <div class="hero-watermark">AI &amp; IDEAS</div>
+        <div class="hero-silhouette">
+          <svg viewBox="0 0 500 720" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <radialGradient id="sil-glow" cx="50%" cy="35%" r="55%">
+                <stop offset="0%" stop-color="#FF987B" stop-opacity="0.35" />
+                <stop offset="45%" stop-color="#FF4B1F" stop-opacity="0.18" />
+                <stop offset="100%" stop-color="#080808" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="sil-body" x1="250" y1="60" x2="250" y2="700" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#080808" stop-opacity="0.88" />
+                <stop offset="65%" stop-color="#190404" stop-opacity="0.72" />
+                <stop offset="100%" stop-color="#080808" stop-opacity="0.96" />
+              </linearGradient>
+              <filter id="sil-blur" x="-30%" y="-30%" width="160%" height="160%">
+                <feGaussianBlur stdDeviation="20" />
+              </filter>
+            </defs>
+            <circle cx="255" cy="250" r="215" fill="url(#sil-glow)" />
+            <g filter="url(#sil-blur)">
+              <ellipse cx="268" cy="148" rx="46" ry="56" fill="url(#sil-body)" />
+              <path
+                d="M204 232C225 198 288 194 316 232L356 368L410 538L354 562L292 414L244 680L166 680L198 418L132 542L84 510L164 340L204 232Z"
+                fill="url(#sil-body)"
+              />
+            </g>
+          </svg>
+        </div>
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <!-- Left: Oversized Editorial Hero Typography -->
+        <div class="hero-content">
+          <div class="hero-eyebrow hero-reveal" style="--delay: 0.05s">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>01 — INTRODUCTION</span>
+          </div>
+
+          <h1 class="hero-headline hero-reveal" style="--delay: 0.14s">
+            <span class="line">Building my</span>
+            <span class="line">future in</span>
+            <span class="line"><span class="gradient-text">AI, one idea</span></span>
+            <span class="line">at a time.</span>
+          </h1>
+
+          <div class="hero-tags hero-reveal" style="--delay: 0.24s" aria-label="Focus tags">
+            <span class="pill-tag">B.Tech CS &amp; AI/ML</span>
+            <span class="pill-tag">Python</span>
+            <span class="pill-tag">Startup Enthusiast</span>
+            <span class="pill-tag">Problem Solver</span>
+          </div>
+
+          <div class="hero-cta-group hero-reveal" style="--delay: 0.34s">
+            <a href="#about" class="btn-primary-split">
+              <span class="btn-text">Explore My Journey</span>
+              <span class="btn-circle" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
+
+            <a href="#projects" class="btn-outline-pill">
+              <span>View My Projects</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Floating Profile Card -->
+        <aside class="hero-profile-wrap hero-reveal" style="--delay: 0.28s" aria-label="Profile Card">
+          <div class="profile-card">
+            <div class="profile-card-top">
+              <span class="card-emblem" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3L20 10L12 17L4 10L12 3Z" fill="#F5F2EE" />
+                  <path d="M7 16.5H17L12 21.5L7 16.5Z" fill="#FF4B1F" />
+                </svg>
+              </span>
+
+              <div class="status-pill">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span id="card-status-text">Currently exploring &amp; building</span>
+              </div>
+            </div>
+
+            <!-- Editable Portrait Frame -->
+            <div class="portrait-frame" id="hero-portrait-frame">
+              <!-- Populated by app.js: displays real portrait if configured, or artistic editable placeholder -->
+            </div>
+
+            <div class="profile-identity">
+              <h2 class="profile-name" id="card-name">Samiksha Kucheriya</h2>
+              <p class="profile-role" id="card-role">Aspiring AI Engineer &amp; Future Founder</p>
+              <p class="profile-location">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 21s-6-5.686-6-11a6 6 0 1 1 12 0c0 5.314-6 11-6 11Z" />
+                  <circle cx="12" cy="10" r="2.2" />
+                </svg>
+                <span id="card-location">India</span>
+              </p>
+            </div>
+
+            <div class="profile-meta-links">
+              <a
+                href="mailto:samikshakucheriya@gmail.com"
+                class="profile-email-link"
+                id="card-email-link"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg>
+                <span id="card-email-text">samikshakucheriya@gmail.com</span>
+              </a>
+
+              <div class="profile-icon-row">
+                <a
+                  href="https://github.com/samikshakucheriya"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="icon-pill-btn"
+                  id="card-github-link"
+                  aria-label="Samiksha Kucheriya on GitHub"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+
+                <button
+                  type="button"
+                  class="icon-pill-btn subtle"
+                  id="card-replace-portrait-btn"
+                  title="Update links or portrait"
+                >
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M12 20h9" stroke-linecap="round" />
+                    <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>Edit Card</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="availability-bar">
+              <span class="availability-dot" aria-hidden="true"></span>
+              <span id="card-availability">Open to learning, collaborations &amp; ideas</span>
+            </div>
+
+            <a href="#contact" class="card-footer-cta">
+              <span>Start a Conversation</span>
+              <span class="card-footer-arrow" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About Me">
+        <span class="scroll-line"></span>
+        <span>SCROLL</span>
+      </a>
+    </section>
+
+    <!-- =====================================================================
+         2. ABOUT ME
+    ====================================================================== -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">02 — ABOUT ME</span>
+          <h2 class="section-title">
+            Not an expert yet. <span class="gradient-text">Just getting started.</span>
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="about-lead">
+              Hey, I'm Samiksha — a first-year B.Tech Computer Science student specializing in AI and Machine Learning at Newton School of Technology.
+            </p>
+            <p class="about-body">
+              I'm currently learning Python, exploring AI, understanding how technology works behind the scenes, and getting comfortable with the terminal. I'm fascinated by startups, big ideas, and the process of turning a simple thought into something real.
+            </p>
+            <p class="about-body">
+              I enjoy public speaking, working in teams, sharing ideas, and learning by experimenting. This portfolio is a snapshot of my journey — everything I'm learning, building, exploring, and hoping to create next.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-chip">
+                <span class="chip-kicker">CAMPUS</span>
+                <span class="chip-value">Newton School of Technology</span>
+              </div>
+              <div class="highlight-chip">
+                <span class="chip-kicker">MINDSET</span>
+                <span class="chip-value">Learn by Experimenting</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="chapter-card reveal" aria-label="Current Chapter">
+            <div class="chapter-card-glow" aria-hidden="true"></div>
+            <div class="chapter-header">
+              <span class="chapter-badge">CURRENT CHAPTER</span>
+              <span class="chapter-live-tag">Year 01</span>
+            </div>
+
+            <div class="chapter-rows">
+              <div class="chapter-row">
+                <span class="chapter-label">FIRST YEAR</span>
+                <p class="chapter-value">B.Tech Computer Science — AI/ML</p>
+              </div>
+              <div class="chapter-row">
+                <span class="chapter-label">CURRENTLY LEARNING</span>
+                <p class="chapter-value">Python · Terminal · AI Fundamentals</p>
+              </div>
+              <div class="chapter-row">
+                <span class="chapter-label">CURRENTLY INTERESTED IN</span>
+                <p class="chapter-value">Startups · Building Ideas · Technology</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. SKILLS
+    ====================================================================== -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">03 — SKILLS &amp; EXPLORATION</span>
+          <h2 class="section-title">
+            What I'm learning <span class="gradient-text">&amp; leaning into.</span>
+          </h2>
+          <p class="section-subtitle">
+            An honest map of my current foundations, daily tools, areas of curiosity, and personal strengths — no inflated percentages.
+          </p>
+        </div>
+
+        <div class="skills-categories" id="skills-container">
+          <!-- Dynamically rendered by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. S&AI OPEN-SOURCE CONTRIBUTIONS
+    ====================================================================== -->
+    <section id="contributions" class="section contributions-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label-row">
+            <span class="section-label">04 — S&amp;AI OPEN-SOURCE CONTRIBUTIONS</span>
+            <span class="assessment-badge">Open-Source Activity Log</span>
+          </div>
+          <h2 class="section-title">
+            Small contributions. <span class="gradient-text">Real impact.</span>
+          </h2>
+          <p class="section-subtitle">
+            Learning how collaborative software development works — one pull request at a time.
+          </p>
+        </div>
+
+        <!-- Futuristic GitHub Activity Dashboard -->
+        <div class="dashboard-shell reveal" id="sai-dashboard">
+          <div class="dashboard-topbar">
+            <div class="repo-info">
+              <span class="repo-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                  <path d="M9 18c-4.51 2-5-2-7-2" />
+                </svg>
+              </span>
+              <div>
+                <span class="repo-kicker">S&amp;AI PROJECTS REPOSITORY</span>
+                <div id="sai-repo-link-slot" class="repo-link-slot">
+                  <!-- Populated by js/app.js -->
+                </div>
+              </div>
+            </div>
+
+            <div class="dashboard-controls">
+              <div class="pr-stats" id="pr-stats" aria-label="Pull request counts">
+                <!-- Populated by js/app.js -->
+              </div>
+              <button type="button" class="btn-ghost-sm" id="open-add-pr-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 5v14M5 12h14" stroke-linecap="round" />
+                </svg>
+                <span>Add / Edit PRs</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="dashboard-filters" id="pr-filters" role="tablist" aria-label="Filter pull requests by status">
+            <button type="button" class="filter-pill active" data-filter="all" role="tab" aria-selected="true">All Entries</button>
+            <button type="button" class="filter-pill" data-filter="merged" role="tab" aria-selected="false">Merged</button>
+            <button type="button" class="filter-pill" data-filter="open" role="tab" aria-selected="false">Open</button>
+            <button type="button" class="filter-pill" data-filter="closed" role="tab" aria-selected="false">Closed</button>
+          </div>
+
+          <div class="pr-cards-grid" id="pr-cards-grid">
+            <!-- Populated by js/app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. PROJECTS
+    ====================================================================== -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header projects-header reveal">
+          <div>
+            <span class="section-label">05 — PROJECTS</span>
+            <h2 class="section-title">
+              Things I've built. <span class="gradient-text">Things I'm building.</span>
+            </h2>
+          </div>
+          <button type="button" class="btn-ghost-sm" id="open-add-project-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 5v14M5 12h14" stroke-linecap="round" />
+            </svg>
+            <span>Add / Edit Project</span>
+          </button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Populated by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. EDUCATION & ACHIEVEMENTS
+    ====================================================================== -->
+    <section id="journey" class="section journey-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">06 — EDUCATION &amp; ACHIEVEMENTS</span>
+          <h2 class="section-title">
+            The journey <span class="gradient-text">so far.</span>
+          </h2>
+        </div>
+
+        <div class="journey-layout">
+          <!-- Timeline -->
+          <div class="timeline-wrap reveal">
+            <h3 class="subsection-heading">Education Timeline</h3>
+            <div class="timeline" id="education-timeline">
+              <!-- Populated by js/app.js -->
+            </div>
+          </div>
+
+          <!-- Separate Editable Achievements Area -->
+          <div class="achievements-wrap reveal">
+            <div class="achievements-head">
+              <h3 class="subsection-heading">Achievements &amp; Future Milestones</h3>
+              <span class="honest-note">Editable placeholders ready to fill</span>
+            </div>
+            <div class="achievements-grid" id="achievements-grid">
+              <!-- Populated by js/app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7. CONTACT
+    ====================================================================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-glow" aria-hidden="true"></div>
+          <span class="section-label">07 — CONTACT</span>
+          <h2 class="contact-title">
+            Have an idea? <span class="gradient-text">Let's make something out of it.</span>
+          </h2>
+          <p class="contact-subtitle">
+            I'm always up for learning something new, meeting creative people, exploring startup ideas, and building things together.
+          </p>
+
+          <div class="contact-actions" id="contact-actions">
+            <a href="mailto:samikshakucheriya@gmail.com" class="contact-btn primary" id="contact-email-btn">
+              <span class="contact-btn-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg>
+              </span>
+              <span class="contact-btn-text">
+                <small>Email</small>
+                <strong>samikshakucheriya@gmail.com</strong>
+              </span>
+            </a>
+
+            <a
+              href="https://github.com/samikshakucheriya"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-btn"
+              id="contact-github-btn"
+            >
+              <span class="contact-btn-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+              </span>
+              <span class="contact-btn-text">
+                <small>GitHub</small>
+                <strong>@samikshakucheriya</strong>
+              </span>
+            </a>
+
+            <!-- LinkedIn slot rendered dynamically by app.js -->
+            <div id="contact-linkedin-slot"></div>
+
+            <button type="button" class="contact-copy-btn" id="copy-email-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              <span id="copy-email-label">Copy Email</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-name">Samiksha Kucheriya</span>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <span class="footer-tagline">B.Tech CS (AI &amp; ML) · Newton School of Technology</span>
+      </div>
+      <div class="footer-right">
+        <button type="button" class="footer-customize-btn" id="open-studio-btn">
+          Customize Portfolio Data
+        </button>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =======================================================================
+       PROJECT DETAIL MODAL
+  ======================================================================== -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow" id="modal-project-eyebrow">PROJECT BLUEPRINT</span>
+          <h3 class="modal-title" id="modal-project-title">Project Title</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="project-modal" aria-label="Close project details">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="project-modal-body">
+        <!-- Populated dynamically by js/app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       PORTFOLIO CONTENT STUDIO / PLACEHOLDER HELPER MODAL
+  ======================================================================== -->
+  <div class="modal-backdrop" id="studio-modal" role="dialog" aria-modal="true" aria-labelledby="studio-modal-title" hidden>
+    <div class="modal-panel studio-panel">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow">EASY PORTFOLIO EDITOR</span>
+          <h3 class="modal-title" id="studio-modal-title">Update Links, S&amp;AI PRs &amp; Projects</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="studio-modal" aria-label="Close editor">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body studio-body">
+        <p class="studio-intro">
+          Changes here preview instantly in your browser (saved locally) and generate the updated <code>js/data.js</code> file so you can make them permanent in your codebase.
+        </p>
+
+        <div class="studio-tabs" role="tablist">
+          <button type="button" class="studio-tab active" data-studio-tab="links">Links &amp; Portrait</button>
+          <button type="button" class="studio-tab" data-studio-tab="prs">S&amp;AI PRs</button>
+          <button type="button" class="studio-tab" data-studio-tab="projects">Projects</button>
+          <button type="button" class="studio-tab" data-studio-tab="export">Export data.js</button>
+        </div>
+
+        <!-- Tab 1: Links & Portrait -->
+        <div class="studio-pane active" id="studio-pane-links">
+          <form id="studio-links-form" class="studio-form">
+            <label class="field-group">
+              <span>LinkedIn Profile URL</span>
+              <input type="url" id="input-linkedin-url" placeholder="https://www.linkedin.com/in/your-handle/" />
+            </label>
+            <label class="field-group">
+              <span>S&amp;AI Projects Repository URL</span>
+              <input type="url" id="input-sai-repo-url" placeholder="https://github.com/org/sai-projects" />
+            </label>
+            <label class="field-group">
+              <span>Portrait Image Path or URL (e.g. assets/portrait.jpg)</span>
+              <input type="text" id="input-portrait-src" placeholder="assets/portrait.jpg" />
+            </label>
+            <div class="studio-form-actions">
+              <button type="submit" class="btn-solid-accent">Save Preview</button>
+              <button type="button" class="btn-ghost-sm" id="reset-local-overrides-btn">Reset to js/data.js Defaults</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Tab 2: S&AI PRs -->
+        <div class="studio-pane" id="studio-pane-prs">
+          <form id="studio-pr-form" class="studio-form">
+            <div class="form-row-2">
+              <label class="field-group">
+                <span>Task ID</span>
+                <input type="text" id="input-pr-task-id" placeholder="e.g. TASK-01" required />
+              </label>
+              <label class="field-group">
+                <span>Status</span>
+                <select id="input-pr-status">
+                  <option value="open">Open</option>
+                  <option value="merged">Merged</option>
+                  <option value="closed">Closed</option>
+                </select>
+              </label>
+            </div>
+            <label class="field-group">
+              <span>PR Title</span>
+              <input type="text" id="input-pr-title" placeholder="Concise pull request title" required />
+            </label>
+            <label class="field-group">
+              <span>What I Changed</span>
+              <textarea id="input-pr-changed" rows="2" placeholder="Describe the files or logic you modified..." required></textarea>
+            </label>
+            <label class="field-group">
+              <span>Technical Reason</span>
+              <textarea id="input-pr-reason" rows="2" placeholder="Explain why this approach was needed..." required></textarea>
+            </label>
+            <label class="field-group">
+              <span>GitHub PR Link</span>
+              <input type="url" id="input-pr-link" placeholder="https://github.com/org/repo/pull/12" required />
+            </label>
+            <div class="studio-form-actions">
+              <button type="submit" class="btn-solid-accent">Add Pull Request Card</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Tab 3: Projects -->
+        <div class="studio-pane" id="studio-pane-projects">
+          <form id="studio-project-form" class="studio-form">
+            <label class="field-group">
+              <span>Project Title</span>
+              <input type="text" id="input-proj-title" placeholder="e.g. Smart Study CLI" required />
+            </label>
+            <label class="field-group">
+              <span>Problem Statement</span>
+              <textarea id="input-proj-problem" rows="2" placeholder="What problem does this solve?" required></textarea>
+            </label>
+            <label class="field-group">
+              <span>My Solution</span>
+              <textarea id="input-proj-solution" rows="2" placeholder="How did you solve it?" required></textarea>
+            </label>
+            <label class="field-group">
+              <span>How It Works / Architecture</span>
+              <textarea id="input-proj-arch" rows="2" placeholder="Inputs -> processing -> output"></textarea>
+            </label>
+            <div class="form-row-2">
+              <label class="field-group">
+                <span>Technologies Used (comma separated)</span>
+                <input type="text" id="input-proj-tech" placeholder="Python, CLI, Git" />
+              </label>
+              <label class="field-group">
+                <span>My Individual Contribution</span>
+                <input type="text" id="input-proj-contrib" placeholder="Built the core parser..." />
+              </label>
+            </div>
+            <div class="form-row-2">
+              <label class="field-group">
+                <span>GitHub Repository Link</span>
+                <input type="url" id="input-proj-github" placeholder="https://github.com/samikshakucheriya/..." />
+              </label>
+              <label class="field-group">
+                <span>Documentation Link (optional)</span>
+                <input type="url" id="input-proj-docs" placeholder="https://..." />
+              </label>
+            </div>
+            <div class="studio-form-actions">
+              <button type="submit" class="btn-solid-accent">Add Project Card</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Tab 4: Export -->
+        <div class="studio-pane" id="studio-pane-export">
+          <p class="export-help">
+            Copy this generated snippet and paste it into <code>js/data.js</code> to save your updates permanently in your files.
+          </p>
+          <pre class="export-code" id="export-code-preview"></pre>
+          <div class="studio-form-actions">
+            <button type="button" class="btn-solid-accent" id="copy-export-btn">Copy js/data.js</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
+
