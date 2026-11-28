@@ -453,7 +453,7 @@
                   }
                   ${
                     isSafeHttpUrl(proj.docsUrl)
-                      ? `<a href="${escapeHtml(proj.docsUrl)}" target="_blank" rel="noopener noreferrer" class="ext-link-pill">Docs</a>`
+                      ? `<a href="${escapeHtml(proj.docsUrl)}" target="_blank" rel="noopener noreferrer" class="ext-link-pill">Live Demo ↗</a>`
                       : ""
                   }
                 </div>
@@ -591,7 +591,7 @@
       },
       {
         label: "Documentation Link (If Available)",
-        val: isSafeHttpUrl(proj.docsUrl) ? proj.docsUrl : "[ Optional documentation / README URL ]",
+        val: isSafeHttpUrl(proj.docsUrl) ? proj.docsUrl : "[ Optional live demo or documentation URL ]",
         isLink: isSafeHttpUrl(proj.docsUrl),
       },
     ];
