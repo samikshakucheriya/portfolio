@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="60%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#FF4B1F" stop-opacity="0.72" />
+      <stop offset="45%" stop-color="#8F0909" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#080808" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5F2EE" />
+      <stop offset="50%" stop-color="#FF987B" />
+      <stop offset="100%" stop-color="#FF4B1F" />
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151314" />
+      <stop offset="100%" stop-color="#0B0B0C" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="#080808" />
+  <rect width="800" height="450" fill="url(#bgGlow)" />
+
+  <!-- Floating Nav Pill -->
+  <rect x="145" y="24" width="510" height="32" rx="16" fill="#0D0C0D" fill-opacity="0.82" stroke="#F5F2EE" stroke-opacity="0.16" />
+  <circle cx="169" cy="40" r="6" fill="#FF4B1F" />
+  <rect x="270" y="36" width="38" height="8" rx="4" fill="#F5F2EE" fill-opacity="0.85" />
+  <rect x="322" y="36" width="34" height="8" rx="4" fill="#A8A29D" fill-opacity="0.55" />
+  <rect x="370" y="36" width="34" height="8" rx="4" fill="#A8A29D" fill-opacity="0.55" />
+  <rect x="418" y="36" width="54" height="8" rx="4" fill="#A8A29D" fill-opacity="0.55" />
+  <rect x="486" y="36" width="42" height="8" rx="4" fill="#A8A29D" fill-opacity="0.55" />
+  <rect x="575" y="31" width="68" height="18" rx="9" fill="#FF4B1F" />
+
+  <!-- Left Hero Typography Representation -->
+  <text x="58" y="114" fill="#FF987B" font-family="monospace" font-size="11" letter-spacing="2">01 — INTRODUCTION</text>
+  <text x="58" y="160" fill="#F5F2EE" font-family="sans-serif" font-weight="700" font-size="40">Building my</text>
+  <text x="58" y="204" fill="#F5F2EE" font-family="sans-serif" font-weight="700" font-size="40">future in</text>
+  <text x="58" y="248" fill="url(#accentText)" font-family="sans-serif" font-weight="700" font-size="40">AI, one idea</text>
+  <text x="58" y="292" fill="#F5F2EE" font-family="sans-serif" font-weight="700" font-size="40">at a time.</text>
+
+  <!-- Pill Tags -->
+  <rect x="58" y="318" width="110" height="24" rx="12" fill="#080808" fill-opacity="0.45" stroke="#F5F2EE" stroke-opacity="0.25" />
+  <rect x="176" y="318" width="66" height="24" rx="12" fill="#080808" fill-opacity="0.45" stroke="#F5F2EE" stroke-opacity="0.25" />
+  <rect x="250" y="318" width="118" height="24" rx="12" fill="#080808" fill-opacity="0.45" stroke="#F5F2EE" stroke-opacity="0.25" />
+
+  <!-- CTA Pills -->
+  <rect x="58" y="364" width="152" height="36" rx="18" fill="#F5F2EE" fill-opacity="0.1" stroke="#F5F2EE" stroke-opacity="0.28" />
+  <circle cx="192" cy="382" r="12" fill="#F5F2EE" />
+  <rect x="222" y="364" width="124" height="36" rx="18" fill="#080808" fill-opacity="0.4" stroke="#F5F2EE" stroke-opacity="0.28" />
+
+  <!-- Right Floating Profile Card -->
+  <rect x="502" y="88" width="240" height="320" rx="22" fill="url(#cardBg)" stroke="#F5F2EE" stroke-opacity="0.16" />
+  <rect x="600" y="104" width="124" height="20" rx="10" fill="#F5F2EE" fill-opacity="0.06" stroke="#F5F2EE" stroke-opacity="0.12" />
+  <circle cx="613" cy="114" r="3.5" fill="#4ADE80" />
+  <rect x="520" y="136" width="204" height="150" rx="14" fill="#8F0909" fill-opacity="0.55" stroke="#FF987B" stroke-opacity="0.25" />
+  <circle cx="622" cy="196" r="28" fill="#180D0D" />
+  <path d="M566 286C574 242 595 224 622 224C649 224 670 242 678 286H566Z" fill="#180D0D" />
+  <rect x="556" y="302" width="132" height="12" rx="6" fill="#F5F2EE" fill-opacity="0.9" />
+  <rect x="572" y="322" width="100" height="8" rx="4" fill="#FF987B" fill-opacity="0.75" />
+  <rect x="520" y="346" width="204" height="22" rx="11" fill="#F5F2EE" fill-opacity="0.9" />
+  <rect x="520" y="376" width="204" height="20" rx="10" fill="#F5F2EE" fill-opacity="0.06" stroke="#F5F2EE" stroke-opacity="0.16" />
+</svg>
+

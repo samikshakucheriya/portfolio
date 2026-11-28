@@ -35,12 +35,16 @@
 
   function isSafeHttpUrl(url) {
     if (!url || typeof url !== "string") return false;
-    try {
-      const parsed = new URL(url.trim());
-      return parsed.protocol === "https:" || parsed.protocol === "http:";
-    } catch {
-      return false;
+    const trimmed = url.trim();
+    if (typeof URL === "function") {
+      try {
+        const parsed = new URL(trimmed);
+        return parsed.protocol === "https:" || parsed.protocol === "http:";
+      } catch {
+        return false;
+      }
     }
+    return /^https?:\/\/[^\s]+$/i.test(trimmed);
   }
 
   function isSafeAssetPath(src) {
@@ -284,14 +288,21 @@
     });
 
     if (filtered.length === 0) {
+      const isEmptyAll = pullRequests.length === 0 && activePrFilter === "all";
       gridEl.innerHTML = `
         <div class="pr-card is-placeholder">
           <div class="pr-card-head">
-            <span class="pr-task-badge">FILTER: ${escapeHtml(activePrFilter.toUpperCase())}</span>
+            <span class="pr-task-badge">${
+              isEmptyAll ? "AWAITING FIRST PR" : `FILTER: ${escapeHtml(activePrFilter.toUpperCase())}`
+            }</span>
             <span class="pr-status-badge pending">0 Entries</span>
           </div>
           <p class="pr-field-value placeholder-text">
-            No ${escapeHtml(activePrFilter)} pull requests recorded yet. Add your PR details when you submit one!
+            ${
+              isEmptyAll
+                ? "No pull requests logged yet. Add your first S&AI PR (Task ID, Title, Changes, Technical Reason, Link, and Status) once submitted."
+                : `No ${escapeHtml(activePrFilter)} pull requests recorded yet.`
+            }
           </p>
         </div>
       `;
@@ -367,6 +378,8 @@
     const grid = document.getElementById("projects-grid");
     if (!grid) return;
 
+    grid.classList.toggle("is-single", state.projects.length === 1);
+
     grid.innerHTML = state.projects
       .map((proj, index) => {
         const isPlaceholder = Boolean(proj.isPlaceholder);
@@ -392,7 +405,7 @@
         const techTags =
           Array.isArray(proj.technologies) && proj.technologies.length > 0
             ? proj.technologies.map((t) => `<span class="tech-tag">${escapeHtml(t)}</span>`).join("")
-            : `<span class="tech-tag">Editable Blueprint</span><span class="tech-tag">Slot ${numberLabel}</span>`;
+            : "";
 
         return `
           <article class="project-card">
@@ -402,31 +415,27 @@
               <div class="project-meta-top">
                 <span class="project-index">PROJECT // ${numberLabel}</span>
                 <span class="pr-status-badge ${isPlaceholder ? "pending" : "open"}">
-                  ${isPlaceholder ? "In Incubation" : "Active Build"}
+                  ${isPlaceholder ? "In Incubation" : "Live Build"}
                 </span>
               </div>
 
               <h3 class="project-title">${escapeHtml(titleText)}</h3>
               <p class="project-summary">
-                ${
-                  isPlaceholder
-                    ? "Editable project card ready for your problem statement, architecture, technologies, individual contribution, and links."
-                    : escapeHtml(proj.problemStatement || "Open blueprint for full project details.")
-                }
+                ${escapeHtml(proj.problemStatement || "Open blueprint for full project details.")}
               </p>
 
               <div class="project-blueprint-list">
                 <div class="blueprint-item">
-                  <span>Problem</span>
-                  <span>${proj.problemStatement ? escapeHtml(proj.problemStatement.slice(0, 48)) + (proj.problemStatement.length > 48 ? "…" : "") : "Placeholder slot"}</span>
+                  <span>Solution</span>
+                  <span>${proj.mySolution ? escapeHtml(proj.mySolution.slice(0, 62)) + (proj.mySolution.length > 62 ? "…" : "") : "—"}</span>
                 </div>
                 <div class="blueprint-item">
                   <span>Contribution</span>
-                  <span>${proj.myContribution ? escapeHtml(proj.myContribution.slice(0, 48)) + (proj.myContribution.length > 48 ? "…" : "") : "Editable slot"}</span>
+                  <span>${proj.myContribution ? escapeHtml(proj.myContribution.slice(0, 62)) + (proj.myContribution.length > 62 ? "…" : "") : "—"}</span>
                 </div>
               </div>
 
-              <div class="project-tech-tags">${techTags}</div>
+              ${techTags ? `<div class="project-tech-tags">${techTags}</div>` : ""}
 
               <div class="project-actions">
                 <button type="button" class="btn-inspect" data-inspect-project="${escapeHtml(proj.id)}">
@@ -440,7 +449,7 @@
                   ${
                     isSafeHttpUrl(proj.githubUrl)
                       ? `<a href="${escapeHtml(proj.githubUrl)}" target="_blank" rel="noopener noreferrer" class="ext-link-pill">GitHub Repo</a>`
-                      : `<button type="button" class="ext-link-pill" data-open-studio="projects">Add GitHub Link</button>`
+                      : ""
                   }
                   ${
                     isSafeHttpUrl(proj.docsUrl)
@@ -487,7 +496,7 @@
               <h4 class="achievement-cat">${escapeHtml(ach.category)}</h4>
               <p class="achievement-text">${escapeHtml(ach.title || ach.detail)}</p>
             </div>
-            <span class="achievement-slot-pill">${ach.isPlaceholder ? "Editable Slot" : "Recorded"}</span>
+            <span class="achievement-slot-pill">${ach.isPlaceholder ? "Upcoming" : "Recorded"}</span>
           </article>
         `
         )
