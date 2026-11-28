@@ -438,13 +438,6 @@
               ${techTags ? `<div class="project-tech-tags">${techTags}</div>` : ""}
 
               <div class="project-actions">
-                <button type="button" class="btn-inspect" data-inspect-project="${escapeHtml(proj.id)}">
-                  <span>Inspect Blueprint</span>
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                </button>
-
                 <div class="project-ext-links">
                   ${
                     isSafeHttpUrl(proj.githubUrl)
